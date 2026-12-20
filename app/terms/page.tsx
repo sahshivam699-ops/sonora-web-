@@ -1,0 +1,8 @@
+export default function Terms(){return <div className="legal"><h1>Terms of Use</h1><p className="muted">Last updated: December 2026</p>
+<h2>1. The service</h2><p>SONORA lets users upload audio, share it publicly or keep it private, listen, download where the uploader allows, like songs and build playlists. The service is provided free and ad-free, “as is”, and may change or pause for maintenance.</p>
+<h2>2. Your uploads</h2><p>You keep ownership of your music. By choosing Public, you grant SONORA a non-exclusive licence to store, stream and (if you enable downloads) distribute that track to listeners, with your “Uploaded by” credit. You must own the music or have permission to share it. Private uploads are stored for your own access.</p>
+<h2>3. Acceptable use</h2><p>No pirated music, no spam, no malware, no harassment, no attempts to break rate limits, storage limits or other users’ privacy. We may hide or remove content and suspend accounts that break these rules, including repeat copyright infringers.</p>
+<h2>4. Accounts</h2><p>Accounts are optional. You are responsible for your password and activity. Guest uploads are tied to your browser; clearing browser data may lose guest management access.</p>
+<h2>5. Downloads</h2><p>Downloads are provided only where the uploader allows them, for personal listening. Downloading does not transfer any rights in the music.</p>
+<h2>6. Liability</h2><p>To the extent permitted by law, SONORA is not liable for user-uploaded content or for losses from service interruptions. Nothing here limits liability that cannot legally be limited.</p>
+<h2>7. Contact</h2><p>Questions: reach the owner via Instagram <a href="https://www.instagram.com/clutchy_fx/" target="_blank" rel="noreferrer">@clutchy_fx</a>.</p></div>}
